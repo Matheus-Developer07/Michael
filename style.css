@@ -1,0 +1,92 @@
+:root {
+  /* Fundo */
+  --bg-principal: #281415;
+
+  /* Vermelhos / vinho */
+  --vermelho-profundo: #4A0D12;
+  --vermelho-vinho: #5E1218;
+  --vermelho-suave: #7A1F25;
+
+  /* Dourados */
+  --dourado-principal: #C9A646;
+  --dourado-claro: #E6C76A;
+  --dourado-escuro: #8C6B1F;
+
+  /* Tons de pele / luz */
+  --bege-claro: #F2E6C9;
+  --bege-medio: #D9C7A3;
+
+  /* Neutros */
+  --marrom: #6B4A2E;
+  --preto-suave: #1A1A1A;
+}
+*{
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+    background-color: var(--bege-medio);
+}
+/* Michael Post */
+.centerMichael{
+    display: flex;
+    justify-content: center;
+}
+.divMichael{
+    background-color: var(--bg-principal);
+    width: 100vw;
+    height: 80vh;
+    display: flex;
+    justify-content: center;
+    box-shadow: 0px 10px 10px var(--bg-principal);
+    z-index: 100;
+}
+/* Baseboard */
+.baseboard{
+    width: 100%;
+    height: 20vh;
+    background-color: var(--bege-medio);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 5%;
+}
+.txtAd{
+    margin: 0.1%;
+    font-family: 'Great Vibes', cursive;
+    font-size: 2rem;
+    max-width: fit-content;
+    color: var(--vermelho-vinho);
+    text-decoration: underline var(--vermelho-vinho);
+}
+.divButton{
+    width: 100%;
+    height: 20vh;
+    background-color: var(--bege-medio);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.cineArt{
+    padding: 3%;
+    border: none;
+    border-radius: 15px;
+    font-size: 1.5rem;
+    color: var(--bege-claro);
+    background-color: var(--vermelho-vinho);
+    box-shadow: 0px 0px 20px var(--preto-suave);
+}
+.cineArt:hover{
+    background-color: #2b070a;
+    color: #7a7363;
+}
+.divAtb{
+    width: 100%;
+    background-color: var(--bege-medio);
+    display: flex;
+    justify-content: end;
+}
+.atribuicao{
+    margin-right: 5px;
+}
